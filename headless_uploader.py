@@ -52,7 +52,8 @@ def send_telegram_notification(platform_name, video_title, video_url, remaining_
         "chat_id": chat_id,
         "text": message,
         "parse_mode": "HTML",
-        "disable_web_page_preview": False
+        "disable_web_page_preview": False,
+        "disable_notification": True
     }
     try:
         requests.post(url, json=payload, timeout=10)
