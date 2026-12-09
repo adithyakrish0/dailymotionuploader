@@ -15,6 +15,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: dailymotion-upload
+  cancel-in-progress: false
+
 jobs:
   upload-video:
     runs-on: ubuntu-latest
